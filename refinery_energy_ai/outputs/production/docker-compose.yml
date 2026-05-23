@@ -1,0 +1,34 @@
+version: '3.8'
+
+services:
+  refinery-energy-ai:
+    build: .
+    container_name: refinery_energy_ai
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./outputs:/app/outputs
+      - ./configs:/app/configs
+    environment:
+      - APP_NAME=refinery_energy_ai
+      - LOG_LEVEL=INFO
+    restart: unless-stopped
+
+  # Optional: Redis for caching
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+
+  # Optional: Prometheus for metrics
+  prometheus:
+    image: prom/prometheus:latest
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./configs/prometheus.yml:/etc/prometheus/prometheus.yml
+
+volumes:
+  redis_data:

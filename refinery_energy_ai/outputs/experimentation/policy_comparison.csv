@@ -1,0 +1,7 @@
+metric,conservative,aggressive
+Total Recommendations,4947.0,4947.0
+Acceptance Rate,0.45,0.88
+Avg Implementation,0.75,0.92
+Avg Benefit,0.35,0.52
+Stability Score,0.85,0.68
+Override Count,10.0,45.0

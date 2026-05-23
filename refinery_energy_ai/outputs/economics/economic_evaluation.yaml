@@ -1,0 +1,54 @@
+assumptions:
+  co2_factor: 0.4 kg CO2/MWh
+  discount_rate: 8%
+  fuel_cost_per_unit: $5.00/unit
+  maintenance_cost: $100.00/hour
+  operating_hours_per_year: 8760 hours
+  plant_lifecycle: 20 years
+metrics:
+  annualized_value: !!python/object/apply:numpy._core.multiarray.scalar
+  - &id001 !!python/object/apply:numpy.dtype
+    args:
+    - f8
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    w/UoBDhTjEE=
+  avoided_losses: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    zczMnIX+VkE=
+  co2_reduction_annual_tons: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    CtejcD3WskA=
+  fuel_savings_annual: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    w/UoBCe+jEE=
+  fuel_savings_monthly: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    hetRWG8pU0E=
+  npv: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    ZmYmAMhdwUE=
+  operating_cost_savings: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    w/UoBDhTjEE=
+  payback_months: 6.0
+  roi: !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    m+YdpyiOokA=

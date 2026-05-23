@@ -1,0 +1,14 @@
+application:
+  name: "Refinery Energy Optimization Decision Engine"
+  version: "0.1.0"
+  environment: "development"
+
+paths:
+  outputs: "outputs"
+  data: "data"
+  logs: "outputs/logs"
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "outputs/logs/app.log"

@@ -1,0 +1,59 @@
+config:
+  oxygen_optimal: 3.5
+  rolling_windows:
+    long: 24H
+    medium: 6H
+    short: 1H
+  stability_threshold_std: 2.0
+  stack_temp_baseline: 300.0
+feature_count: 47
+feature_names:
+- throughput
+- furnace_load
+- ambient_temp
+- fuel_gas_flow
+- air_flow
+- oxygen
+- stack_temp
+- fouling_index
+- regime
+- excess_air_ratio
+- combustion_efficiency_estimate
+- oxygen_roll_short
+- oxygen_roll_medium
+- oxygen_roll_long
+- stack_temp_roll_short
+- stack_temp_roll_medium
+- stack_temp_roll_long
+- furnace_load_roll_short
+- furnace_load_roll_medium
+- furnace_load_roll_long
+- fuel_gas_flow_roll_short
+- fuel_gas_flow_roll_medium
+- fuel_gas_flow_roll_long
+- oxygen_deviation
+- oxygen_deviation_roll_short
+- oxygen_deviation_roll_medium
+- oxygen_deviation_roll_long
+- fuel_efficiency_ratio
+- fuel_efficiency_ratio_roll_short
+- fuel_efficiency_ratio_roll_medium
+- fuel_efficiency_ratio_roll_long
+- air_fuel_ratio
+- stack_loss_deviation
+- stack_loss_severity
+- fouling_severity
+- fouling_rate
+- fouling_rate_roll_short
+- fouling_rate_roll_medium
+- fouling_rate_roll_long
+- fouling_acceleration
+- oxygen_stability
+- stack_temp_stability
+- furnace_load_stability
+- operational_stability_score
+- combustion_quality_index
+- excess_air_penalty
+- incomplete_combustion_risk
+new_features: 36
+original_columns: 11

@@ -1,0 +1,12 @@
+avg_confidence: 0.7759377791009229
+avg_expected_benefit: 0.4018532301280143
+by_category:
+  fouling_remediation: 911
+  reduce_excess_oxygen: 1874
+  reduce_stack_losses: 1475
+  stabilize_operation: 2458
+by_priority:
+  critical: 773
+  high: 4660
+  medium: 1285
+total_recommendations: 6718

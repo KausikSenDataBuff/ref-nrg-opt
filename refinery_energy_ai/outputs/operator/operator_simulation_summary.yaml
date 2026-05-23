@@ -1,0 +1,47 @@
+accept_count: !!python/object/apply:numpy._core.multiarray.scalar
+- &id001 !!python/object/apply:numpy.dtype
+  args:
+  - i8
+  - false
+  - true
+  state: !!python/tuple
+  - 3
+  - <
+  - null
+  - null
+  - null
+  - -1
+  - -1
+  - 0
+- !!binary |
+  SgMAAAAAAAA=
+delay_count: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  MgAAAAAAAAA=
+overall_acceptance_rate: !!python/object/apply:numpy._core.multiarray.scalar
+- !!python/object/apply:numpy.dtype
+  args:
+  - f8
+  - false
+  - true
+  state: !!python/tuple
+  - 3
+  - <
+  - null
+  - null
+  - null
+  - -1
+  - -1
+  - 0
+- !!binary |
+  bxKDwMqh5T8=
+partial_count: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  rAAAAAAAAAA=
+reject_count: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  tAEAAAAAAAA=
+total_responses: 1500

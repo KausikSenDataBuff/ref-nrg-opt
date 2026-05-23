@@ -1,0 +1,61 @@
+anomalous_pct: !!python/object/apply:numpy._core.multiarray.scalar
+- &id001 !!python/object/apply:numpy.dtype
+  args:
+  - f8
+  - false
+  - true
+  state: !!python/tuple
+  - 3
+  - <
+  - null
+  - null
+  - null
+  - -1
+  - -1
+  - 0
+- !!binary |
+  chzHcRzHI0A=
+combustion_efficiency_mean: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  y4yz9gClUEA=
+combustion_efficiency_std: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  fTKN0OnYEUA=
+excess_air_ratio_mean: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  EHCaPKMFFkA=
+fouling_index_max: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  AAAAAAAA8D8=
+fouling_index_mean: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  QzgDLDHv4j8=
+fuel_gas_flow_mean: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  s6l15kfNmEA=
+high_load_pct: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  juM4juN4LUA=
+oxygen_mean: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  km4/N9YzDEA=
+oxygen_std: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  FCHNmK0j5j8=
+stack_temp_mean: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  p7FU03u+c0A=
+stack_temp_std: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  W5mxbR1uRkA=

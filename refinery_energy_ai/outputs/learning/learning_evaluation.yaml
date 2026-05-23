@@ -1,0 +1,84 @@
+best_actions_over_time:
+- stabilize_operation
+- reduce_stack_losses
+- fouling_remediation
+- optimize_air_fuel_ratio
+- reduce_stack_losses
+- stabilize_operation
+- stabilize_operation
+- stabilize_operation
+- reduce_stack_losses
+- stabilize_operation
+final_avg_reward: !!python/object/apply:numpy._core.multiarray.scalar
+- &id001 !!python/object/apply:numpy.dtype
+  args:
+  - f8
+  - false
+  - true
+  state: !!python/tuple
+  - 3
+  - <
+  - null
+  - null
+  - null
+  - -1
+  - -1
+  - 0
+- !!binary |
+  QNdvxB6LqD8=
+final_policy:
+  fouling_remediation: 0.047678826440438214
+  optimize_air_fuel_ratio: 0.04795816085156694
+  reduce_excess_oxygen: 0.04794383697813126
+  reduce_stack_losses: 0.04791330344993187
+  stabilize_operation: 0.047973904304471696
+improvement: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  AAAAAAAAAAA=
+initial_avg_reward: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  QNdvxB6LqD8=
+learning_trend:
+- !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    QNdvxB6LqD8=
+- !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    QNdvxB6LqD8=
+- !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    QNdvxB6LqD8=
+- !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    QNdvxB6LqD8=
+- !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    QNdvxB6LqD8=
+- !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    QNdvxB6LqD8=
+- !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    QNdvxB6LqD8=
+- !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    QNdvxB6LqD8=
+- !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    QNdvxB6LqD8=
+- !!python/object/apply:numpy._core.multiarray.scalar
+  - *id001
+  - !!binary |
+    QNdvxB6LqD8=
+n_episodes: 10

@@ -1,0 +1,57 @@
+avg_energy_savings: !!python/object/apply:numpy._core.multiarray.scalar
+- &id001 !!python/object/apply:numpy.dtype
+  args:
+  - f8
+  - false
+  - true
+  state: !!python/tuple
+  - 3
+  - <
+  - null
+  - null
+  - null
+  - -1
+  - -1
+  - 0
+- !!binary |
+  DBaYXxePvD8=
+avg_safety_penalty: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  AAAAAAAAAAA=
+avg_stability_change: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  XEHTEiujYT8=
+failure_rate: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  AAAAAAAAAAA=
+max_reward: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  xLEubqMBzD8=
+mean_reward: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  i0V4IFePqD8=
+min_reward: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  YTJVMCqpY78=
+rewards_by_category:
+  marginal: 0.043201677148846956
+  partial: 0.14683043478260868
+std_reward: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  kKXSK4wWpT8=
+success_rate: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  AAAAAAAAAAA=
+total_energy_savings: !!python/object/apply:numpy._core.multiarray.scalar
+- *id001
+- !!binary |
+  iIVa07zjS0A=
+total_rewards: 500

@@ -1,0 +1,358 @@
+anomalous:
+  combustion_efficiency_estimate:
+    max: !!python/object/apply:numpy._core.multiarray.scalar
+    - &id001 !!python/object/apply:numpy.dtype
+      args:
+      - f8
+      - false
+      - true
+      state: !!python/tuple
+      - 3
+      - <
+      - null
+      - null
+      - null
+      - -1
+      - -1
+      - 0
+    - !!binary |
+      tDvoEUXGUkA=
+    mean: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      lIEh/h8ITkA=
+    min: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      wrKN71/KRUA=
+    std: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      IRIt4+H1GkA=
+  furnace_load:
+    max: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      AAAAAAAAWUA=
+    mean: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      CvyMdwwRVEA=
+    min: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      NIbK66N5RUA=
+    std: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      3pAbNM5QMEA=
+  oxygen:
+    max: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      +3QuKc1YHEA=
+    mean: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      dPtPrZ+4EUA=
+    min: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      4XwWh2VNAkA=
+    std: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      r4UfLe0U8z8=
+  stack_temp:
+    max: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      JHINPOXjfkA=
+    mean: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      JUPfhTY7dkA=
+    min: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      AAAAAABAb0A=
+    std: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      esfR4EtkTkA=
+high_load:
+  combustion_efficiency_estimate:
+    max: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      Fk+yuWxWUkA=
+    mean: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      1YwV2kJIUEA=
+    min: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      whcH7OBSTEA=
+    std: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      aSYv7FxBBUA=
+  furnace_load:
+    max: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      AAAAAAAAWUA=
+    mean: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      5JvDBwmzVEA=
+    min: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      UcCVPQGoSEA=
+    std: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      Pos4AwSxLkA=
+  oxygen:
+    max: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      gISg1O12E0A=
+    mean: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      psmwOCFMDkA=
+    min: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      IEEf09CDBUA=
+    std: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      4s4LkdDv1T8=
+  stack_temp:
+    max: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      eYT9ewBWeUA=
+    mean: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      SiJKyTfrc0A=
+    min: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      AAAAAABAb0A=
+    std: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      hXMvtqOYQ0A=
+low_load:
+  combustion_efficiency_estimate:
+    max: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      RLlu4SpUU0A=
+    mean: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      l28Ae86FUUA=
+    min: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      KIyo/rTLTkA=
+    std: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      tQO/VYiRBEA=
+  furnace_load:
+    max: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      AAAAAAAAWUA=
+    mean: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      jx08ohheUkA=
+    min: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      AAAAAAAAREA=
+    std: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      zLpDsmLWMEA=
+  oxygen:
+    max: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      ovCPYdxsEEA=
+    mean: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      QHkJbl/0B0A=
+    min: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      +MNz3zdb/z8=
+    std: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      OAu3Ok4r1j8=
+  stack_temp:
+    max: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      FKaD7myteEA=
+    mean: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      UmsGCw2sckA=
+    min: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      AAAAAABAb0A=
+    std: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      wTY1cidNQ0A=
+normal:
+  combustion_efficiency_estimate:
+    max: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      saYjrAVHU0A=
+    mean: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      515xRET6UEA=
+    min: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      KVgm4ItfTUA=
+    std: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      shrbzeE7BkA=
+  furnace_load:
+    max: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      AAAAAAAAWUA=
+    mean: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      OXpgc1HfU0A=
+    min: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      KtZg7Y/uRUA=
+    std: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      3M5HkyhAMEA=
+  oxygen:
+    max: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      ItEjvi2XEkA=
+    mean: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      lDU/NVFjCkA=
+    min: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      XghPstufAEA=
+    std: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      0/HmzJBM1j8=
+  stack_temp:
+    max: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      0q49w/LEeEA=
+    mean: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      m8MvOBN/c0A=
+    min: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      AAAAAABAb0A=
+    std: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      GE/DtbxJREA=
+startup_shutdown:
+  combustion_efficiency_estimate:
+    max: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      RMd2WYHIUEA=
+    mean: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      QSQwlms9TkA=
+    min: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      xus6+4TOSkA=
+    std: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      zycJE/n+BkA=
+  furnace_load:
+    max: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      AAAAAAAAWUA=
+    mean: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      79ksOoHJU0A=
+    min: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      +AQ5nCQcRkA=
+    std: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      kLdnb8gGMEA=
+  oxygen:
+    max: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      yA0y4PUgF0A=
+    mean: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      dG46yuUqE0A=
+    min: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      0z0lfzWtDUA=
+    std: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      bhruxSqe1j8=
+  stack_temp:
+    max: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      DMj+Hs4deEA=
+    mean: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      yViM/Gtzc0A=
+    min: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      AAAAAABAb0A=
+    std: !!python/object/apply:numpy._core.multiarray.scalar
+    - *id001
+    - !!binary |
+      VSP9IskeREA=

@@ -1,0 +1,41 @@
+
+openapi: 3.0.0
+info:
+  title: Refinery Energy Optimization API
+  version: 0.1.0
+  description: REST API for refinery energy optimization decision engine
+
+paths:
+  /health:
+    get:
+      summary: Health check
+      responses:
+        200:
+          description: Service is healthy
+
+  /recommendations:
+    get:
+      summary: Get optimization recommendations
+      parameters:
+        - name: limit
+          in: query
+          schema:
+            type: integer
+            default: 100
+      responses:
+        200:
+          description: List of recommendations
+
+  /opportunities:
+    get:
+      summary: Get detected opportunities
+      responses:
+        200:
+          description: List of opportunities
+
+  /economics:
+    get:
+      summary: Get economic evaluation
+      responses:
+        200:
+          description: Economic metrics
